@@ -1,0 +1,259 @@
+﻿@import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Orbitron:wght@500;700;800&display=swap');
+
+:root {
+  --bg: #060b16;
+  --bg-2: #0b1222;
+  --surface: rgba(16, 26, 44, 0.82);
+  --surface-2: rgba(11, 19, 34, 0.88);
+  --text: #d8f4ff;
+  --muted: #8ea8bd;
+  --line: rgba(116, 179, 255, 0.28);
+  --cyan: #20e3ff;
+  --aqua: #59f6d3;
+  --blue: #4e7dff;
+  --glow: 0 0 0 1px rgba(32, 227, 255, 0.22), 0 16px 40px rgba(0, 0, 0, 0.5);
+  --radius: 16px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Chakra Petch", "Segoe UI", sans-serif;
+  color: var(--text);
+  line-height: 1.6;
+  background:
+    radial-gradient(circle at 8% -10%, rgba(32, 227, 255, 0.28), transparent 38%),
+    radial-gradient(circle at 92% 0%, rgba(78, 125, 255, 0.25), transparent 36%),
+    linear-gradient(180deg, var(--bg) 0%, var(--bg-2) 100%);
+  position: relative;
+  overflow-x: hidden;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(rgba(116, 179, 255, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(116, 179, 255, 0.07) 1px, transparent 1px);
+  background-size: 32px 32px;
+  mask-image: radial-gradient(circle at center, black 45%, transparent 90%);
+  z-index: -1;
+}
+
+header,
+nav,
+main,
+footer {
+  width: min(1040px, calc(100% - 2rem));
+}
+
+header {
+  margin: 1.5rem auto 1rem;
+  border-radius: calc(var(--radius) + 4px);
+  border: 1px solid var(--line);
+  background:
+    linear-gradient(135deg, rgba(18, 42, 76, 0.88), rgba(10, 24, 44, 0.88)),
+    radial-gradient(circle at 20% 10%, rgba(89, 246, 211, 0.14), transparent 45%);
+  color: var(--text);
+  text-align: center;
+  padding: 2.6rem 1.2rem;
+  box-shadow: var(--glow);
+  animation: rise-in 0.7s ease both;
+}
+
+header h1 {
+  margin: 0;
+  font-family: "Orbitron", "Chakra Petch", sans-serif;
+  font-size: clamp(1.7rem, 4.3vw, 2.7rem);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  text-shadow: 0 0 14px rgba(32, 227, 255, 0.5);
+}
+
+header p {
+  margin: 0.85rem auto 0;
+  max-width: 64ch;
+  color: var(--muted);
+  font-size: clamp(0.95rem, 2.4vw, 1.1rem);
+}
+
+nav {
+  margin: 0 auto 1.2rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  padding: 0.75rem;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: var(--surface-2);
+  backdrop-filter: blur(8px);
+  box-shadow: var(--glow);
+  animation: rise-in 0.7s ease 0.1s both;
+}
+
+nav a {
+  text-decoration: none;
+  color: #b9ecff;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  padding: 0.48rem 0.82rem;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease, color 0.2s ease;
+}
+
+nav a:hover,
+nav a:focus-visible {
+  color: #ffffff;
+  border-color: rgba(32, 227, 255, 0.55);
+  box-shadow: 0 0 0 2px rgba(32, 227, 255, 0.18), 0 0 18px rgba(32, 227, 255, 0.38);
+  transform: translateY(-2px);
+  outline: none;
+}
+
+main {
+  margin: 0 auto;
+  display: grid;
+  gap: 1rem;
+}
+
+section {
+  background:
+    linear-gradient(145deg, rgba(20, 35, 59, 0.8), rgba(9, 18, 34, 0.9)),
+    var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+  box-shadow: var(--glow);
+  position: relative;
+  overflow: hidden;
+  animation: rise-in 0.65s ease both;
+}
+
+section:nth-of-type(2) {
+  animation-delay: 0.08s;
+}
+
+section:nth-of-type(3) {
+  animation-delay: 0.16s;
+}
+
+section:nth-of-type(4) {
+  animation-delay: 0.24s;
+}
+
+section::before {
+  pointer-events: none;
+  z-index: 0;
+  content: "";
+  position: absolute;
+  inset: -60% -40% auto;
+  height: 180px;
+  background: radial-gradient(circle, rgba(32, 227, 255, 0.18), transparent 65%);
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+
+section:hover {
+  transform: translateY(-2px);
+  transition: transform 0.22s ease;
+}
+
+section:hover::before {
+  opacity: 1;
+}
+
+section > * {
+  position: relative;
+  z-index: 1;
+}
+
+section h2 {
+  margin-top: 0;
+  margin-bottom: 0.6rem;
+  font-family: "Orbitron", "Chakra Petch", sans-serif;
+  font-size: clamp(1.08rem, 2.4vw, 1.35rem);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--aqua);
+}
+
+
+#fa_contacts #inner {
+  padding-left: 1.1rem;
+}
+
+ul {
+  margin: 0.45rem 0 0;
+  padding-left: 1.1rem;
+}
+
+li,
+p {
+  color: #c6d9e8;
+  margin: 0.5rem 0;
+}
+
+a {
+  color: var(--cyan);
+  font-weight: 600;
+  text-decoration-color: rgba(32, 227, 255, 0.4);
+  text-underline-offset: 2px;
+}
+
+a:hover {
+  color: #a4f6ff;
+}
+
+footer {
+  margin: 1.5rem auto;
+  padding: 0.95rem 1rem;
+  text-align: center;
+  color: var(--muted);
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  box-shadow: var(--glow);
+}
+
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 700px) {
+  header {
+    padding: 2rem 1rem;
+  }
+
+  nav {
+    gap: 0.45rem;
+    padding: 0.68rem;
+  }
+
+  nav a {
+    width: 100%;
+    text-align: center;
+  }
+
+  section {
+    padding: 1rem;
+  }
+}
+
