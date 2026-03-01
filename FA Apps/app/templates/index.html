@@ -1,146 +1,184 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Reference links for FA workflows and support resources">
-    <title>IGS Link References</title>
-    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Reference links for FA workflows and support resources" />
+  <title>IGS Link References</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}" />
 </head>
+
 <body>
+  <header class="page-header">
+    <div class="brand-tab">
+      <img
+        class="brand-logo"
+        src="{{ url_for('static', filename='ingrasys.png') }}"
+        alt="Ingrasys logo"
+      />
 
-<header>
-    <h1>IGS Link References</h1>
-    <p>Hello, FA team member, these are the links we use for daily FA & debug workflow. Make sure to read the site descriptions.</p>
-</header>
+      <div class="brand-text">
+        <h1>IGS Link References</h1>
+        <p>Hello, FA team member — these are the links we use for daily FA & debug workflow. Click a site name to view its description.</p>
+      </div>
+    </div>
+  </header>
 
-<main>
+  <main class="container">
 
+    <section class="category" id="bonepile">
+      <h2 class="category-title">Bonepile Excel Sheet</h2>
 
-    <section id="bonepile">
-        <h2>
-            <a href="https://nvidia.sharepoint.com/:x:/r/sites/Oberon-GB_Foxconn/_layouts/15/Doc.aspx?sourcedoc=%7Bbdafdce1-a563-47db-bda4-aeb0015130a6%7D&action=default&CID=f883c2a8-a41f-48d8-96d7-c2fbfd58ecf1&_SRM=2%3AE%3A27"
-               target="_blank" rel="noopener noreferrer">
-                The Bonepile
-            </a>
-        </h2>
-        <p>This is our bonepile with NVIDIA. Be careful what to put here, our customer can see it! Don't forget to also update the FA Log Webpage!</p>
+      <details class="site">
+        <summary class="site-summary">NV Bonepile</summary>
+        <div class="site-body">
+          <p>This is our bonepile with NVIDIA. Be careful what to put here, our customer can see it! Don't forget to also update the FA Log Webpage!</p>
+          <a class="site-link" href="https://nvidia.sharepoint.com/:x:/r/sites/Oberon-GB_Foxconn/_layouts/15/Doc.aspx?sourcedoc=%7Bbdafdce1-a563-47db-bda4-aeb0015130a6%7D&action=default&CID=f883c2a8-a41f-48d8-96d7-c2fbfd58ecf1&_SRM=2%3AE%3A27"
+             target="_blank" rel="noopener noreferrer">
+            Open The Bonepile →
+          </a>
+        </div>
+      </details>
     </section>
 
-    <section id="informational">
-        <details>
-            <summary>Informational</summary>
+    <!-- Informational -->
+    <section class="category" id="informational">
+      <h2 class="category-title">Informational</h2>
 
-            <section id="crabber">
-                <h2><a href="http://10.16.138.66:8000/#/home" target="_blank" rel="noopener noreferrer">Crabber</a></h2>
-                <p>Need to run an online/offline test? Need testing status/data/logs? Go here!</p>
-            </section>
+      <details class="site" id="crabber">
+        <summary class="site-summary">Crabber</summary>
+        <div class="site-body">
+          <p>Need to run an online/offline test? Need testing status/data/logs? Go here!</p>
+          <a class="site-link" href="http://10.16.138.66:8000/#/home" target="_blank" rel="noopener noreferrer">Open Crabber →</a>
+        </div>
+      </details>
 
-            <section id="sfc">
-                <h2><a href="http://10.16.137.110/System/Main.jsp" target="_blank" rel="noopener noreferrer">SFC</a></h2>
-                <p>This is SFC, the main database for tray and material information. Shows kitting information.</p>
-            </section>
+      <details class="site" id="sfc">
+        <summary class="site-summary">SFC</summary>
+        <div class="site-body">
+          <p>This is SFC, the main database for tray and material information. Shows kitting information.</p>
+          <a class="site-link" href="http://10.16.137.110/System/Main.jsp" target="_blank" rel="noopener noreferrer">Open SFC →</a>
+        </div>
+      </details>
 
-            <section id="share_point">
-                <h2><a href="https://fiicorp.sharepoint.com/sites/FII_IGS_SJ-FA/SitePages/CollabHome.aspx"
-                       target="_blank" rel="noopener noreferrer">Team Sharepoint</a></h2>
-                <p>This is where we go for training materials or any informational sources.</p>
-            </section>
-
-        </details>
+      <details class="site" id="share_point">
+        <summary class="site-summary">Team Sharepoint</summary>
+        <div class="site-body">
+          <p>This is where we go for training materials or any informational sources.</p>
+          <a class="site-link" href="https://fiicorp.sharepoint.com/sites/FII_IGS_SJ-FA/SitePages/CollabHome.aspx" target="_blank" rel="noopener noreferrer">
+            Open Team Sharepoint →
+          </a>
+        </div>
+      </details>
     </section>
 
+    <!-- Worklogs -->
+    <section class="category" id="worklogs">
+      <h2 class="category-title">Worklogs</h2>
 
-    <section id="worklogs">
-        <details>
-            <summary>Worklogs</summary>
+      <details class="site" id="fa_log">
+        <summary class="site-summary">FA Log</summary>
+        <div class="site-body">
+          <p>This is the FA Log Webpage that is made by Kerry. (USE THIS FOR LOGS)</p>
+          <a class="site-link" href="http://10.16.138.67:8080/" target="_blank" rel="noopener noreferrer">Open FA Log →</a>
+        </div>
+      </details>
 
-            <section id="fa_log">
-                <h2><a href="http://10.16.138.67:8080/" target="_blank" rel="noopener noreferrer">FA Log</a></h2>
-                <p>This is the FA Log Webpage that is made by Kerry. (USE THIS FOR LOGS)</p>
-            </section>
-
-            <section id="fa_work_log">
-                <h2><a href="https://fiicorp.sharepoint.com/:x:/r/sites/FII_IGS_SJ-FA/_layouts/15/Doc.aspx?sourcedoc=%7B509B92ED-AF90-469E-B858-6B11453B4F94%7D&file=FA_Work_Log.xlsx&action=default"
-                       target="_blank" rel="noopener noreferrer">FA Work Log</a></h2>
-                <p>This is the FA Log Excel that is old but can be helpful to look for old parts. (POSSIBLY OUTDATED)</p>
-            </section>
-
-        </details>
+      <details class="site" id="fa_work_log">
+        <summary class="site-summary">FA Work Log</summary>
+        <div class="site-body">
+          <p>This is the FA Log Excel that is old but can be helpful to look for old parts. (POSSIBLY OUTDATED)</p>
+          <a class="site-link" href="https://fiicorp.sharepoint.com/:x:/r/sites/FII_IGS_SJ-FA/_layouts/15/Doc.aspx?sourcedoc=%7B509B92ED-AF90-469E-B858-6B11453B4F94%7D&file=FA_Work_Log.xlsx&action=default"
+             target="_blank" rel="noopener noreferrer">
+            Open FA Work Log →
+          </a>
+        </div>
+      </details>
     </section>
 
+    <!-- Parts -->
+    <section class="category" id="parts">
+      <h2 class="category-title">Parts</h2>
 
-    <section id="parts">
-        <details>
-            <summary>Parts</summary>
+      <details class="site" id="parts_tracking">
+        <summary class="site-summary">ETF Parts Tracking</summary>
+        <div class="site-body">
+          <p>This is where you should go for requesting and returning materials.</p>
+          <a class="site-link" href="https://fiicorp.sharepoint.com/:x:/r/sites/FII_IGS_SJ-FA/_layouts/15/Doc.aspx?sourcedoc=%7B5378D0EA-C916-424C-8A03-03893815C5BA%7D&file=ETF%20FA%20-%20Parts%20Tracking.xlsx&action=default"
+             target="_blank" rel="noopener noreferrer">
+            Open Parts Tracking →
+          </a>
+        </div>
+      </details>
 
-            <section id="parts_tracking">
-                <h2><a href="https://fiicorp.sharepoint.com/:x:/r/sites/FII_IGS_SJ-FA/_layouts/15/Doc.aspx?sourcedoc=%7B5378D0EA-C916-424C-8A03-03893815C5BA%7D&file=ETF%20FA%20-%20Parts%20Tracking.xlsx&action=default"
-                       target="_blank" rel="noopener noreferrer">ETF Parts Tracking</a></h2>
-                <p>This is where you should go for requesting and returning materials.</p>
-            </section>
+      <details class="site" id="material_req_ret">
+        <summary class="site-summary">Material Request/Return</summary>
+        <div class="site-body">
+          <p>Having issues returning using the Parts Tracking Log? Use me!</p>
+          <a class="site-link" href="http://10.16.128.46:5002/material" target="_blank" rel="noopener noreferrer">Open Material Request/Return →</a>
+        </div>
+      </details>
 
-            <section id="material_req_ret">
-                <h2><a href="http://10.16.128.46:5002/material" target="_blank" rel="noopener noreferrer">Material Request/Return</a></h2>
-                <p>Having issues returning using the Parts Tracking Log? Use Me!</p>
-            </section>
-
-            <section id="te_reject">
-                <h2><a href="https://ingrasystw-my.sharepoint.com/"
-                       target="_blank" rel="noopener noreferrer">SQE's TE Rejected PN Log</a></h2>
-                <p>Every time we return something, make sure to add an entry into this log.</p>
-            </section>
-
-        </details>
+      <details class="site" id="te_reject">
+        <summary class="site-summary">SQE's TE Rejected PN Log</summary>
+        <div class="site-body">
+          <p>Every time we return something, make sure to add an entry into this log.</p>
+          <a class="site-link" href="https://ingrasystw-my.sharepoint.com/" target="_blank" rel="noopener noreferrer">Open TE Rejected PN Log →</a>
+        </div>
+      </details>
     </section>
 
+    <!-- Tools -->
+    <section class="category" id="tools">
+      <h2 class="category-title">Tools</h2>
 
-    <section id="tools">
-        <details>
-            <summary>Tools</summary>
+      <details class="site" id="etf_monitor">
+        <summary class="site-summary">ETF Monitor</summary>
+        <div class="site-body">
+          <p>This is the ETF Monitor made by Kerry that we can use to look at trays plugged into ETF.</p>
+          <a class="site-link" href="http://10.16.138.67:8000/" target="_blank" rel="noopener noreferrer">Open ETF Monitor →</a>
+        </div>
+      </details>
 
-            <section id="etf_monitor">
-                <h2><a href="http://10.16.138.67:8000/" target="_blank" rel="noopener noreferrer">ETF Monitor</a></h2>
-                <p>This is the ETF Monitor made by Kerry that we can use to look at trays plugged into ETF.</p>
-            </section>
-
-            <section id="kitt_v2">
-                <h2><a href="http://10.16.138.67:8000/" target="_blank" rel="noopener noreferrer">Kitt V2</a></h2>
-                <p>This is the tool NV Chan created for us. It has AI features that can help with debug, tracking, etc.</p>
-            </section>
-
-        </details>
+      <details class="site" id="kitt_v2">
+        <summary class="site-summary">Kitt V2</summary>
+        <div class="site-body">
+          <p>This is the tool NV Chan created for us. It has AI features that can help with debug, tracking, etc.</p>
+          <a class="site-link" href="http://10.16.138.67:8000/" target="_blank" rel="noopener noreferrer">Open Kitt V2 →</a>
+        </div>
+      </details>
     </section>
 
-    <section id="contact_info">
-        <details>
-            <summary>Contact Info</summary>
+    <!-- Contact Info -->
+    <section class="category" id="contact_info">
+      <h2 class="category-title">Contact Info</h2>
 
-            <section id="teams_chat">
-                <h2><a href="https://teams.microsoft.com/v2/" target="_blank" rel="noopener noreferrer">Teams Chat</a></h2>
-                <p>Need to reach someone? Go to this Teams Chat.</p>
-            </section>
+      <details class="site" id="teams_chat">
+        <summary class="site-summary">Teams Chat</summary>
+        <div class="site-body">
+          <p>Need to reach someone? Go to this Teams Chat.</p>
+          <a class="site-link" href="https://teams.microsoft.com/v2/" target="_blank" rel="noopener noreferrer">Open Teams →</a>
+        </div>
+      </details>
 
-            <section id="fa_contacts">
-                <h2>FA Contacts</h2>
-                <p>Relevant contact information for our team.</p>
+      <div class="contacts" id="fa_contacts">
+        <h3 class="contacts-title">FA Contacts</h3>
+        <p class="contacts-subtitle">Relevant contact information for our team.</p>
 
-                <ul>
-                    <li>Anna Chen - <a href="mailto:Anna.Chen@FII-NA.com">Anna.Chen@FII-NA.com</a></li>
-                    <li>Kerry Chen - <a href="mailto:Kerry.Chen@fii-na.com">Kerry.Chen@fii-na.com</a></li>
-                    <li>Phuong Pham - <a href="mailto:Phuong.Pham@fii-na.com">Phuong.Pham@fii-na.com</a></li>
-                    <li>FA Email - <a href="mailto:fa.epd2@FII-NA.com">fa.epd2@FII-NA.com</a></li>
-                </ul>
-            </section>
-
-        </details>
+        <ul class="contacts-list">
+          <li>Anna Chen — <a href="mailto:Anna.Chen@FII-NA.com">Anna.Chen@FII-NA.com</a></li>
+          <li>Kerry Chen — <a href="mailto:Kerry.Chen@fii-na.com">Kerry.Chen@fii-na.com</a></li>
+          <li>Phuong Pham — <a href="mailto:Phuong.Pham@fii-na.com">Phuong.Pham@fii-na.com</a></li>
+          <li>FA Email — <a href="mailto:fa.epd2@FII-NA.com">fa.epd2@FII-NA.com</a></li>
+        </ul>
+      </div>
     </section>
 
-</main>
+  </main>
 
-<footer>
+  <footer class="page-footer">
     <p>Made By the FA Team =^w^= For The FA Team.. 2026 💙</p>
-</footer>
-
+  </footer>
 </body>
 </html>
